@@ -12,7 +12,7 @@ dependencies = ["pydantic>=2.14.1", "email-validator>=2.3.0", "niquests>=3.21.2"
 
 [project.urls]
 repository = "https://github.com/impressdesigns/brightsites-sdk"
-documentation = "https://impressdesigns.dev/brightsites-sdk/"
+documentation = "https://impressdesigns.github.io/brightsites-sdk/"
 
 [build-system]
 requires = ["uv_build"]
