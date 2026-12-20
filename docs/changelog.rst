@@ -1,6 +1,7 @@
 Changelog
 =========
 
+- :release:`0.3.0 <20th December 2026>`
 - :feature:`-` Switch the HTTP client from httpx to niquests. **Breaking:** the client's ``client`` attribute
   is now ``session``, and a failed request raises :class:`niquests.HTTPError`
 - :support:`-` Require Python 3.14, the floor the other Impress Designs SDKs already share
